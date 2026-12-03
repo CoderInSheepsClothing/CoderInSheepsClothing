@@ -2,4 +2,4 @@
 
 I'm currently building a couple stealth projects.
 
-[LinkedIn](https://www.linkedin.com/in/nathan-esp/)
+<a href="https://www.linkedin.com/in/nathan-esp/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white" height="25" alt="LinkedIn"></a>
